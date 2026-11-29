@@ -2833,5 +2833,12 @@
     "review_time": "",
     "path": "briefs/2026-11-29-morning/",
     "source": "2026-11-29-morning.md"
+  },
+  {
+    "date": "2026-11-29-afternoon",
+    "title": "What happens to a block after handoff?",
+    "review_time": "",
+    "path": "briefs/2026-11-29-afternoon/",
+    "source": "2026-11-29-afternoon.md"
   }
 ]
