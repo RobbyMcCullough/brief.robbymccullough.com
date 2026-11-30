@@ -2840,5 +2840,12 @@
     "review_time": "",
     "path": "briefs/2026-11-29-afternoon/",
     "source": "2026-11-29-afternoon.md"
+  },
+  {
+    "date": "2026-11-29-evening",
+    "title": "What survives the trip from HTML to blocks?",
+    "review_time": "",
+    "path": "briefs/2026-11-29-evening/",
+    "source": "2026-11-29-evening.md"
   }
 ]
