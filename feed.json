@@ -2854,5 +2854,12 @@
     "review_time": "",
     "path": "briefs/2026-11-30-morning/",
     "source": "2026-11-30-morning.md"
+  },
+  {
+    "date": "2026-11-30-afternoon",
+    "title": "What should an uptime check catch?",
+    "review_time": "",
+    "path": "briefs/2026-11-30-afternoon/",
+    "source": "2026-11-30-afternoon.md"
   }
 ]
