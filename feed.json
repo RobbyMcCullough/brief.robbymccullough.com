@@ -2889,5 +2889,12 @@
     "review_time": "",
     "path": "briefs/2026-12-01-evening/",
     "source": "2026-12-01-evening.md"
+  },
+  {
+    "date": "2026-12-02-morning",
+    "title": "What should an agent check before it publishes?",
+    "review_time": "",
+    "path": "briefs/2026-12-02-morning/",
+    "source": "2026-12-02-morning.md"
   }
 ]
