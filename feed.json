@@ -2882,5 +2882,12 @@
     "review_time": "",
     "path": "briefs/2026-12-01-afternoon/",
     "source": "2026-12-01-afternoon.md"
+  },
+  {
+    "date": "2026-12-01-evening",
+    "title": "Which mobile menu does the editor show?",
+    "review_time": "",
+    "path": "briefs/2026-12-01-evening/",
+    "source": "2026-12-01-evening.md"
   }
 ]
