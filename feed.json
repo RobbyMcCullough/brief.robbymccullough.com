@@ -2917,5 +2917,12 @@
     "review_time": "",
     "path": "briefs/2026-12-03-morning/",
     "source": "2026-12-03-morning.md"
+  },
+  {
+    "date": "2026-12-03-afternoon",
+    "title": "What should a page builder test after activation?",
+    "review_time": "",
+    "path": "briefs/2026-12-03-afternoon/",
+    "source": "2026-12-03-afternoon.md"
   }
 ]
