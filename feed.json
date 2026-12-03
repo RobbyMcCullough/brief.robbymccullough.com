@@ -2910,5 +2910,12 @@
     "review_time": "",
     "path": "briefs/2026-12-02-evening/",
     "source": "2026-12-02-evening.md"
+  },
+  {
+    "date": "2026-12-03-morning",
+    "title": "What makes a failed WordPress test worth trusting?",
+    "review_time": "",
+    "path": "briefs/2026-12-03-morning/",
+    "source": "2026-12-03-morning.md"
   }
 ]
