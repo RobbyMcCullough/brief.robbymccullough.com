@@ -2903,5 +2903,12 @@
     "review_time": "",
     "path": "briefs/2026-12-02-afternoon/",
     "source": "2026-12-02-afternoon.md"
+  },
+  {
+    "date": "2026-12-02-evening",
+    "title": "Will hosts rerun their WordPress 7.2 checks?",
+    "review_time": "",
+    "path": "briefs/2026-12-02-evening/",
+    "source": "2026-12-02-evening.md"
   }
 ]
