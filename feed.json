@@ -2952,5 +2952,12 @@
     "review_time": "",
     "path": "briefs/2026-12-08-afternoon/",
     "source": "2026-12-08-afternoon.md"
+  },
+  {
+    "date": "2026-12-08-evening",
+    "title": "Does a plugin form pick up the new site styles?",
+    "review_time": "",
+    "path": "briefs/2026-12-08-evening/",
+    "source": "2026-12-08-evening.md"
   }
 ]
