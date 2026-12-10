@@ -2980,5 +2980,12 @@
     "review_time": "",
     "path": "briefs/2026-12-09-evening/",
     "source": "2026-12-09-evening.md"
+  },
+  {
+    "date": "2026-12-10-morning",
+    "title": "Can a second designer tell what the client left open?",
+    "review_time": "",
+    "path": "briefs/2026-12-10-morning/",
+    "source": "2026-12-10-morning.md"
   }
 ]
