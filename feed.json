@@ -2973,5 +2973,12 @@
     "review_time": "",
     "path": "briefs/2026-12-09-afternoon/",
     "source": "2026-12-09-afternoon.md"
+  },
+  {
+    "date": "2026-12-09-evening",
+    "title": "What happens to a page when its shortcode plugin goes away?",
+    "review_time": "",
+    "path": "briefs/2026-12-09-evening/",
+    "source": "2026-12-09-evening.md"
   }
 ]
