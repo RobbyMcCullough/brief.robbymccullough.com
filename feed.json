@@ -3001,5 +3001,12 @@
     "review_time": "",
     "path": "briefs/2026-12-10-evening/",
     "source": "2026-12-10-evening.md"
+  },
+  {
+    "date": "2026-12-11-morning",
+    "title": "Can a crawler read the client\u2019s menu?",
+    "review_time": "",
+    "path": "briefs/2026-12-11-morning/",
+    "source": "2026-12-11-morning.md"
   }
 ]
