@@ -2994,5 +2994,12 @@
     "review_time": "",
     "path": "briefs/2026-12-10-afternoon/",
     "source": "2026-12-10-afternoon.md"
+  },
+  {
+    "date": "2026-12-10-evening",
+    "title": "When a client changes the accent color",
+    "review_time": "",
+    "path": "briefs/2026-12-10-evening/",
+    "source": "2026-12-10-evening.md"
   }
 ]
