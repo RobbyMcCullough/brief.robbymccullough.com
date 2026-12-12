@@ -3015,5 +3015,12 @@
     "review_time": "",
     "path": "briefs/2026-12-12-morning/",
     "source": "2026-12-12-morning.md"
+  },
+  {
+    "date": "2026-12-12-afternoon",
+    "title": "Who has the latest client file?",
+    "review_time": "",
+    "path": "briefs/2026-12-12-afternoon/",
+    "source": "2026-12-12-afternoon.md"
   }
 ]
