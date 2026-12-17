@@ -3120,5 +3120,12 @@
     "review_time": "",
     "path": "briefs/2026-12-17-morning/",
     "source": "2026-12-17-morning.md"
+  },
+  {
+    "date": "2026-12-17-afternoon",
+    "title": "Move this button on mobile",
+    "review_time": "",
+    "path": "briefs/2026-12-17-afternoon/",
+    "source": "2026-12-17-afternoon.md"
   }
 ]
