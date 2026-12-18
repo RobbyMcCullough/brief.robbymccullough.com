@@ -3127,5 +3127,12 @@
     "review_time": "",
     "path": "briefs/2026-12-17-afternoon/",
     "source": "2026-12-17-afternoon.md"
+  },
+  {
+    "date": "2026-12-18-afternoon",
+    "title": "What counts as a promise on a client call?",
+    "review_time": "",
+    "path": "briefs/2026-12-18-afternoon/",
+    "source": "2026-12-18-afternoon.md"
   }
 ]
