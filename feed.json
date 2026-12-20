@@ -3169,5 +3169,12 @@
     "review_time": "",
     "path": "briefs/2026-12-20-morning/",
     "source": "2026-12-20-morning.md"
+  },
+  {
+    "date": "2026-12-20-afternoon",
+    "title": "When a search ends without a click",
+    "review_time": "",
+    "path": "briefs/2026-12-20-afternoon/",
+    "source": "2026-12-20-afternoon.md"
   }
 ]
