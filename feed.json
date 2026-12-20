@@ -3155,5 +3155,12 @@
     "review_time": "",
     "path": "briefs/2026-12-19-afternoon/",
     "source": "2026-12-19-afternoon.md"
+  },
+  {
+    "date": "2026-12-19-evening",
+    "title": "Where did my heading go?",
+    "review_time": "",
+    "path": "briefs/2026-12-19-evening/",
+    "source": "2026-12-19-evening.md"
   }
 ]
