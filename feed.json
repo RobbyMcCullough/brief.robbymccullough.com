@@ -3183,5 +3183,12 @@
     "review_time": "",
     "path": "briefs/2026-12-20-evening/",
     "source": "2026-12-20-evening.md"
+  },
+  {
+    "date": "2026-12-21-morning",
+    "title": "When a page breaks in just one browser",
+    "review_time": "",
+    "path": "briefs/2026-12-21-morning/",
+    "source": "2026-12-21-morning.md"
   }
 ]
