@@ -3267,5 +3267,12 @@
     "review_time": "",
     "path": "briefs/2026-12-25-morning/",
     "source": "2026-12-25-morning.md"
+  },
+  {
+    "date": "2026-12-25-afternoon",
+    "title": "Which pixels should the agent leave alone?",
+    "review_time": "",
+    "path": "briefs/2026-12-25-afternoon/",
+    "source": "2026-12-25-afternoon.md"
   }
 ]
