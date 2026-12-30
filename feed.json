@@ -3372,5 +3372,12 @@
     "review_time": "",
     "path": "briefs/2026-12-30-morning/",
     "source": "2026-12-30-morning.md"
+  },
+  {
+    "date": "2026-12-30-afternoon",
+    "title": "Can an agent handle a refund by email?",
+    "review_time": "",
+    "path": "briefs/2026-12-30-afternoon/",
+    "source": "2026-12-30-afternoon.md"
   }
 ]
