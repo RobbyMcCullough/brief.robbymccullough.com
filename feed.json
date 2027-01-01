@@ -3400,5 +3400,12 @@
     "review_time": "",
     "path": "briefs/2026-12-31-afternoon/",
     "source": "2026-12-31-afternoon.md"
+  },
+  {
+    "date": "2026-12-31-evening",
+    "title": "Where does the gap start?",
+    "review_time": "",
+    "path": "briefs/2026-12-31-evening/",
+    "source": "2026-12-31-evening.md"
   }
 ]
