@@ -3372,5 +3372,12 @@
     "review_time": "",
     "path": "trmnl/briefs/2027-01-01-evening/",
     "source": "2027-01-01-evening.md"
+  },
+  {
+    "date": "2027-01-02-morning",
+    "title": "Morning Brief - 2027-01-02",
+    "review_time": "January 2, 2027 at 7:34 AM PST.",
+    "path": "trmnl/briefs/2027-01-02-morning/",
+    "source": "2027-01-02-morning.md"
   }
 ]

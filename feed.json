@@ -3428,5 +3428,12 @@
     "review_time": "",
     "path": "briefs/2027-01-01-evening/",
     "source": "2027-01-01-evening.md"
+  },
+  {
+    "date": "2027-01-02-morning",
+    "title": "Can the schedule take you to the room?",
+    "review_time": "",
+    "path": "briefs/2027-01-02-morning/",
+    "source": "2027-01-02-morning.md"
   }
 ]
