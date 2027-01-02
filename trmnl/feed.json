@@ -3365,5 +3365,12 @@
     "review_time": "",
     "path": "trmnl/briefs/2027-01-01-afternoon/",
     "source": "2027-01-01-afternoon.md"
+  },
+  {
+    "date": "2027-01-01-evening",
+    "title": "Friday evening \u2014 January 1",
+    "review_time": "",
+    "path": "trmnl/briefs/2027-01-01-evening/",
+    "source": "2027-01-01-evening.md"
   }
 ]

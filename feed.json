@@ -3421,5 +3421,12 @@
     "review_time": "",
     "path": "briefs/2027-01-01-afternoon/",
     "source": "2027-01-01-afternoon.md"
+  },
+  {
+    "date": "2027-01-01-evening",
+    "title": "Can a second agent finish the edit?",
+    "review_time": "",
+    "path": "briefs/2027-01-01-evening/",
+    "source": "2027-01-01-evening.md"
   }
 ]
